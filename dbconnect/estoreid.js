@@ -12,7 +12,6 @@ const estoreid1 = [
   "6638917aad80b10b79ddf8b8",
   "6611b01e4378d102940ed886",
   "6aadbdfc9a4e3b8a650b3702",
-  "6b102dac988d605bfde3d644"
 ];
 
 const estoreid2 = [
@@ -34,7 +33,10 @@ const estoreid2 = [
   "69740f525c2c7199df876cbc",
 ];
 
-const estoreid3 = ["68674af77ec6ae28ef74cf67"];
+const estoreid3 = [
+  "68674af77ec6ae28ef74cf67",
+  "6b102dac988d605bfde3d644",
+];
 
 const estoreid = [
   {
